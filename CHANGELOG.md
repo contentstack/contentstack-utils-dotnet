@@ -1,3 +1,7 @@
+### Version: 2.0.2
+#### Date: Dec-29-2026
+- **Fix:** Updated `System.Text.Json` to 10.0.16 to resolve SNYK-DOTNET-SYSTEMTEXTJSON-24337539. No API changes.
+
 ### Version: 2.0.1
 #### Date: July-20-2026
 - **Fix:** Bumped package version to 2.0.1. The 2.0.0 package published on nuget.org was built before `EmbeddedObjectConverter` was added, so the published package and source had silently diverged under the same version number. This release re-publishes with the version number unambiguously matching the source.
